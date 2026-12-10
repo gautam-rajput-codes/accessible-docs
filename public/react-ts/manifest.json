@@ -1,0 +1,793 @@
+[
+  {
+    "index": 0,
+    "title": "Typing Component Props",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-basic-type-examples.md"
+  },
+  {
+    "index": 1,
+    "title": "Class Components",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-class-components.md"
+  },
+  {
+    "index": 2,
+    "title": "Concurrent React",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-concurrent.md"
+  },
+  {
+    "index": 3,
+    "title": "Context",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-context.md"
+  },
+  {
+    "index": 4,
+    "title": "Typing default props",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-default-props.md"
+  },
+  {
+    "index": 5,
+    "title": "Error Boundaries",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-error-boundaries.md"
+  },
+  {
+    "index": 6,
+    "title": "Forms and Events",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-forms-and-events.md"
+  },
+  {
+    "index": 7,
+    "title": "forwardRef/createRef",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-forward-create-ref.md"
+  },
+  {
+    "index": 8,
+    "title": "Function Components",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-function-components.md"
+  },
+  {
+    "index": 9,
+    "title": "Hooks",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-hooks.md"
+  },
+  {
+    "index": 10,
+    "title": "Useful Patterns by Use Case",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-patterns_by_usecase.md"
+  },
+  {
+    "index": 11,
+    "title": "Portals",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-getting-started-portals.md"
+  },
+  {
+    "index": 12,
+    "title": "Introduction",
+    "chapter": "React + TypeScript: Basic",
+    "isChapterIntro": false,
+    "file": "ts-basic-setup.md"
+  },
+  {
+    "index": 13,
+    "title": "CSSProperties",
+    "chapter": "React + TypeScript: Reference",
+    "isChapterIntro": false,
+    "file": "ts-reference-CSSProperties.md"
+  },
+  {
+    "index": 14,
+    "title": "ComponentProps<ElementType>",
+    "chapter": "React + TypeScript: Reference",
+    "isChapterIntro": false,
+    "file": "ts-reference-ComponentProps.md"
+  },
+  {
+    "index": 15,
+    "title": "ReactNode",
+    "chapter": "React + TypeScript: Reference",
+    "isChapterIntro": false,
+    "file": "ts-reference-ReactNode.md"
+  },
+  {
+    "index": 16,
+    "title": "Ref, RefObject, RefCallback",
+    "chapter": "React + TypeScript: Reference",
+    "isChapterIntro": false,
+    "file": "ts-reference-Ref.md"
+  },
+  {
+    "index": 17,
+    "title": "Quick Start",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-index.md"
+  },
+  {
+    "index": 18,
+    "title": "Installation",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-installation.md"
+  },
+  {
+    "index": 19,
+    "title": "Using TypeScript",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-typescript.md"
+  },
+  {
+    "index": 20,
+    "title": "Describing the UI",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-describing-the-ui.md"
+  },
+  {
+    "index": 21,
+    "title": "Adding Interactivity",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-adding-interactivity.md"
+  },
+  {
+    "index": 22,
+    "title": "Managing State",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-managing-state.md"
+  },
+  {
+    "index": 23,
+    "title": "Escape Hatches",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": true,
+    "file": "learn-escape-hatches.md"
+  },
+  {
+    "index": 24,
+    "title": "Add React to an Existing Project",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-add-react-to-an-existing-project.md"
+  },
+  {
+    "index": 25,
+    "title": "Build a React app from Scratch",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-build-a-react-app-from-scratch.md"
+  },
+  {
+    "index": 26,
+    "title": "Choosing the State Structure",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-choosing-the-state-structure.md"
+  },
+  {
+    "index": 27,
+    "title": "Conditional Rendering",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-conditional-rendering.md"
+  },
+  {
+    "index": 28,
+    "title": "Creating a React App",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-creating-a-react-app.md"
+  },
+  {
+    "index": 29,
+    "title": "Editor Setup",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-editor-setup.md"
+  },
+  {
+    "index": 30,
+    "title": "Extracting State Logic into a Reducer",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-extracting-state-logic-into-a-reducer.md"
+  },
+  {
+    "index": 31,
+    "title": "Importing and Exporting Components",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-importing-and-exporting-components.md"
+  },
+  {
+    "index": 32,
+    "title": "JavaScript in JSX with Curly Braces",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-javascript-in-jsx-with-curly-braces.md"
+  },
+  {
+    "index": 33,
+    "title": "Keeping Components Pure",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-keeping-components-pure.md"
+  },
+  {
+    "index": 34,
+    "title": "Lifecycle of Reactive Effects",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-lifecycle-of-reactive-effects.md"
+  },
+  {
+    "index": 35,
+    "title": "Manipulating the DOM with Refs",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-manipulating-the-dom-with-refs.md"
+  },
+  {
+    "index": 36,
+    "title": "Passing Data Deeply with Context",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-passing-data-deeply-with-context.md"
+  },
+  {
+    "index": 37,
+    "title": "Passing Props to a Component",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-passing-props-to-a-component.md"
+  },
+  {
+    "index": 38,
+    "title": "Preserving and Resetting State",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-preserving-and-resetting-state.md"
+  },
+  {
+    "index": 39,
+    "title": "Queueing a Series of State Updates",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-queueing-a-series-of-state-updates.md"
+  },
+  {
+    "index": 40,
+    "title": "React Developer Tools",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-react-developer-tools.md"
+  },
+  {
+    "index": 41,
+    "title": "Reacting to Input with State",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-reacting-to-input-with-state.md"
+  },
+  {
+    "index": 42,
+    "title": "Referencing Values with Refs",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-referencing-values-with-refs.md"
+  },
+  {
+    "index": 43,
+    "title": "Removing Effect Dependencies",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-removing-effect-dependencies.md"
+  },
+  {
+    "index": 44,
+    "title": "Render and Commit",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-render-and-commit.md"
+  },
+  {
+    "index": 45,
+    "title": "Rendering Lists",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-rendering-lists.md"
+  },
+  {
+    "index": 46,
+    "title": "Responding to Events",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-responding-to-events.md"
+  },
+  {
+    "index": 47,
+    "title": "Reusing Logic with Custom Hooks",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-reusing-logic-with-custom-hooks.md"
+  },
+  {
+    "index": 48,
+    "title": "RSC Sandbox Test",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-rsc-sandbox-test.md"
+  },
+  {
+    "index": 49,
+    "title": "Scaling Up with Reducer and Context",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-scaling-up-with-reducer-and-context.md"
+  },
+  {
+    "index": 50,
+    "title": "Separating Events from Effects",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-separating-events-from-effects.md"
+  },
+  {
+    "index": 51,
+    "title": "Setup",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-setup.md"
+  },
+  {
+    "index": 52,
+    "title": "Sharing State Between Components",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-sharing-state-between-components.md"
+  },
+  {
+    "index": 53,
+    "title": "State: A Component's Memory",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-state-a-components-memory.md"
+  },
+  {
+    "index": 54,
+    "title": "State as a Snapshot",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-state-as-a-snapshot.md"
+  },
+  {
+    "index": 55,
+    "title": "Synchronizing with Effects",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-synchronizing-with-effects.md"
+  },
+  {
+    "index": 56,
+    "title": "Thinking in React",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-thinking-in-react.md"
+  },
+  {
+    "index": 57,
+    "title": "Tutorial: Tic-Tac-Toe",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-tutorial-tic-tac-toe.md"
+  },
+  {
+    "index": 58,
+    "title": "Understanding Your UI as a Tree",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-understanding-your-ui-as-a-tree.md"
+  },
+  {
+    "index": 59,
+    "title": "Updating Arrays in State",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-updating-arrays-in-state.md"
+  },
+  {
+    "index": 60,
+    "title": "Updating Objects in State",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-updating-objects-in-state.md"
+  },
+  {
+    "index": 61,
+    "title": "Writing Markup with JSX",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-writing-markup-with-jsx.md"
+  },
+  {
+    "index": 62,
+    "title": "You Might Not Need an Effect",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-you-might-not-need-an-effect.md"
+  },
+  {
+    "index": 63,
+    "title": "Your First Component",
+    "chapter": "React Core Concepts (Learn)",
+    "isChapterIntro": false,
+    "file": "learn-your-first-component.md"
+  },
+  {
+    "index": 64,
+    "title": "<Activity>",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Activity.md"
+  },
+  {
+    "index": 65,
+    "title": "Children",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Children.md"
+  },
+  {
+    "index": 66,
+    "title": "Component",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Component.md"
+  },
+  {
+    "index": 67,
+    "title": "<Fragment> (<>...</>)",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Fragment.md"
+  },
+  {
+    "index": 68,
+    "title": "<Profiler>",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Profiler.md"
+  },
+  {
+    "index": 69,
+    "title": "PureComponent",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-PureComponent.md"
+  },
+  {
+    "index": 70,
+    "title": "<StrictMode>",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-StrictMode.md"
+  },
+  {
+    "index": 71,
+    "title": "<Suspense>",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-Suspense.md"
+  },
+  {
+    "index": 72,
+    "title": "<ViewTransition>",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-ViewTransition.md"
+  },
+  {
+    "index": 73,
+    "title": "act",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-act.md"
+  },
+  {
+    "index": 74,
+    "title": "addTransitionType",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-addTransitionType.md"
+  },
+  {
+    "index": 75,
+    "title": "Built-in React APIs",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-apis.md"
+  },
+  {
+    "index": 76,
+    "title": "cache",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-cache.md"
+  },
+  {
+    "index": 77,
+    "title": "cacheSignal",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-cacheSignal.md"
+  },
+  {
+    "index": 78,
+    "title": "captureOwnerStack",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-captureOwnerStack.md"
+  },
+  {
+    "index": 79,
+    "title": "cloneElement",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-cloneElement.md"
+  },
+  {
+    "index": 80,
+    "title": "Built-in React Components",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-components.md"
+  },
+  {
+    "index": 81,
+    "title": "createContext",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-createContext.md"
+  },
+  {
+    "index": 82,
+    "title": "createElement",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-createElement.md"
+  },
+  {
+    "index": 83,
+    "title": "createRef",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-createRef.md"
+  },
+  {
+    "index": 84,
+    "title": "experimental_taintObjectReference",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-experimental_taintObjectReference.md"
+  },
+  {
+    "index": 85,
+    "title": "experimental_taintUniqueValue",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-experimental_taintUniqueValue.md"
+  },
+  {
+    "index": 86,
+    "title": "forwardRef",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-forwardRef.md"
+  },
+  {
+    "index": 87,
+    "title": "Built-in React Hooks",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": true,
+    "file": "ref-hooks.md"
+  },
+  {
+    "index": 88,
+    "title": "React Reference Overview",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": true,
+    "file": "ref-index.md"
+  },
+  {
+    "index": 89,
+    "title": "isValidElement",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-isValidElement.md"
+  },
+  {
+    "index": 90,
+    "title": "lazy",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-lazy.md"
+  },
+  {
+    "index": 91,
+    "title": "Legacy React APIs",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-legacy.md"
+  },
+  {
+    "index": 92,
+    "title": "memo",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-memo.md"
+  },
+  {
+    "index": 93,
+    "title": "startTransition",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-startTransition.md"
+  },
+  {
+    "index": 94,
+    "title": "use",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-use.md"
+  },
+  {
+    "index": 95,
+    "title": "useActionState",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useActionState.md"
+  },
+  {
+    "index": 96,
+    "title": "useCallback",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useCallback.md"
+  },
+  {
+    "index": 97,
+    "title": "useContext",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useContext.md"
+  },
+  {
+    "index": 98,
+    "title": "useDebugValue",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useDebugValue.md"
+  },
+  {
+    "index": 99,
+    "title": "useDeferredValue",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useDeferredValue.md"
+  },
+  {
+    "index": 100,
+    "title": "useEffect",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useEffect.md"
+  },
+  {
+    "index": 101,
+    "title": "useEffectEvent",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useEffectEvent.md"
+  },
+  {
+    "index": 102,
+    "title": "useId",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useId.md"
+  },
+  {
+    "index": 103,
+    "title": "useImperativeHandle",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useImperativeHandle.md"
+  },
+  {
+    "index": 104,
+    "title": "useInsertionEffect",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useInsertionEffect.md"
+  },
+  {
+    "index": 105,
+    "title": "useLayoutEffect",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useLayoutEffect.md"
+  },
+  {
+    "index": 106,
+    "title": "useMemo",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useMemo.md"
+  },
+  {
+    "index": 107,
+    "title": "useOptimistic",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useOptimistic.md"
+  },
+  {
+    "index": 108,
+    "title": "useReducer",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useReducer.md"
+  },
+  {
+    "index": 109,
+    "title": "useRef",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useRef.md"
+  },
+  {
+    "index": 110,
+    "title": "useState",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useState.md"
+  },
+  {
+    "index": 111,
+    "title": "useSyncExternalStore",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useSyncExternalStore.md"
+  },
+  {
+    "index": 112,
+    "title": "useTransition",
+    "chapter": "React Hooks & API Reference",
+    "isChapterIntro": false,
+    "file": "ref-useTransition.md"
+  }
+]

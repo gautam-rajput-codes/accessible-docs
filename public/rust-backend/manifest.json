@@ -1,0 +1,802 @@
+[
+  {
+    "index": 0,
+    "title": "Introduction to Rust Backend Development",
+    "chapter": "1. Foundations & Async Rust",
+    "isChapterIntro": true,
+    "file": "01-00-rust-backend-intro.md",
+    "lineCount": 95
+  },
+  {
+    "index": 1,
+    "title": "HTTP Fundamentals & REST Architecture",
+    "chapter": "1. Foundations & Async Rust",
+    "isChapterIntro": false,
+    "file": "01-01-http-rest-fundamentals.md",
+    "lineCount": 133
+  },
+  {
+    "index": 2,
+    "title": "Async/Await & Tokio Runtime Basics",
+    "chapter": "1. Foundations & Async Rust",
+    "isChapterIntro": false,
+    "file": "01-02-async-tokio-basics.md",
+    "lineCount": 89
+  },
+  {
+    "index": 3,
+    "title": "Cargo Workspaces & Project Layout for Backends",
+    "chapter": "1. Foundations & Async Rust",
+    "isChapterIntro": false,
+    "file": "01-03-cargo-workspace-layout.md",
+    "lineCount": 98
+  },
+  {
+    "index": 4,
+    "title": "Open-Source Rust Web Ecosystem Overview",
+    "chapter": "1. Foundations & Async Rust",
+    "isChapterIntro": false,
+    "file": "01-04-open-source-ecosystem.md",
+    "lineCount": 74
+  },
+  {
+    "index": 5,
+    "title": "Getting Started with Axum",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": true,
+    "file": "02-00-getting-started-axum.md",
+    "lineCount": 97
+  },
+  {
+    "index": 6,
+    "title": "Hello World Server & axum::serve",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": false,
+    "file": "02-01-hello-world-axum-serve.md",
+    "lineCount": 106
+  },
+  {
+    "index": 7,
+    "title": "Routing Basics (Router, get, post, put, delete)",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": false,
+    "file": "02-02-routing-basics.md",
+    "lineCount": 112
+  },
+  {
+    "index": 8,
+    "title": "Nesting Routers & Merging Routes",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": false,
+    "file": "02-03-nesting-merging-routers.md",
+    "lineCount": 96
+  },
+  {
+    "index": 9,
+    "title": "Fallback Handlers & 404 Responses",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": false,
+    "file": "02-04-fallback-404-handlers.md",
+    "lineCount": 120
+  },
+  {
+    "index": 10,
+    "title": "Graceful Shutdown with Tokio Signals",
+    "chapter": "2. Getting Started with Axum",
+    "isChapterIntro": false,
+    "file": "02-05-graceful-shutdown.md",
+    "lineCount": 79
+  },
+  {
+    "index": 11,
+    "title": "Extractors & Request Handling",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": true,
+    "file": "03-00-extractors-intro.md",
+    "lineCount": 127
+  },
+  {
+    "index": 12,
+    "title": "Path Parameters with Path<T>",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-01-path-parameters.md",
+    "lineCount": 90
+  },
+  {
+    "index": 13,
+    "title": "Query Strings with Query<T> and serde",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-02-query-strings.md",
+    "lineCount": 93
+  },
+  {
+    "index": 14,
+    "title": "JSON Request Bodies with Json<T>",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-03-json-bodies.md",
+    "lineCount": 81
+  },
+  {
+    "index": 15,
+    "title": "Form Data & Multipart File Uploads",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-04-forms-multipart.md",
+    "lineCount": 110
+  },
+  {
+    "index": 16,
+    "title": "Headers, Cookies, and TypedHeader",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-05-headers-cookies.md",
+    "lineCount": 119
+  },
+  {
+    "index": 17,
+    "title": "Custom Extractors with FromRequestParts & FromRequest",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-06-custom-extractors.md",
+    "lineCount": 118
+  },
+  {
+    "index": 18,
+    "title": "Request Validation & Error Formatting",
+    "chapter": "3. Extractors & Request Parsing",
+    "isChapterIntro": false,
+    "file": "03-07-request-validation.md",
+    "lineCount": 104
+  },
+  {
+    "index": 19,
+    "title": "Responses & Error Handling",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": true,
+    "file": "04-00-responses-errors-intro.md",
+    "lineCount": 125
+  },
+  {
+    "index": 20,
+    "title": "The IntoResponse Trait Explained",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": false,
+    "file": "04-01-into-response-trait.md",
+    "lineCount": 103
+  },
+  {
+    "index": 21,
+    "title": "Returning JSON, HTML, and Plain Text",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": false,
+    "file": "04-02-json-html-text-responses.md",
+    "lineCount": 101
+  },
+  {
+    "index": 22,
+    "title": "Custom AppError Type & HTTP Status Mapping",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": false,
+    "file": "04-03-custom-app-error.md",
+    "lineCount": 92
+  },
+  {
+    "index": 23,
+    "title": "Streaming Responses & Server-Sent Events (SSE)",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": false,
+    "file": "04-04-streaming-sse.md",
+    "lineCount": 113
+  },
+  {
+    "index": 24,
+    "title": "WebSockets in Axum (axum::extract::ws)",
+    "chapter": "4. Responses & Error Handling",
+    "isChapterIntro": false,
+    "file": "04-05-websockets-axum.md",
+    "lineCount": 96
+  },
+  {
+    "index": 25,
+    "title": "State & Dependency Injection",
+    "chapter": "5. Application State & DI",
+    "isChapterIntro": true,
+    "file": "05-00-state-di-intro.md",
+    "lineCount": 109
+  },
+  {
+    "index": 26,
+    "title": "Sharing State with State<T> and Arc",
+    "chapter": "5. Application State & DI",
+    "isChapterIntro": false,
+    "file": "05-01-sharing-state-arc.md",
+    "lineCount": 94
+  },
+  {
+    "index": 27,
+    "title": "FromRef for Sub-State Extraction",
+    "chapter": "5. Application State & DI",
+    "isChapterIntro": false,
+    "file": "05-02-from-ref-substate.md",
+    "lineCount": 106
+  },
+  {
+    "index": 28,
+    "title": "Configuration Management with Environment Variables",
+    "chapter": "5. Application State & DI",
+    "isChapterIntro": false,
+    "file": "05-03-env-configuration.md",
+    "lineCount": 108
+  },
+  {
+    "index": 29,
+    "title": "Managing Shared Clients & Background Tasks",
+    "chapter": "5. Application State & DI",
+    "isChapterIntro": false,
+    "file": "05-04-shared-clients-background-tasks.md",
+    "lineCount": 119
+  },
+  {
+    "index": 30,
+    "title": "Middleware & Tower Architecture",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": true,
+    "file": "06-00-middleware-tower-intro.md",
+    "lineCount": 114
+  },
+  {
+    "index": 31,
+    "title": "How tower::Service and Layer Work",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-01-tower-service-layer.md",
+    "lineCount": 137
+  },
+  {
+    "index": 32,
+    "title": "axum::middleware::from_fn and from_fn_with_state",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-02-middleware-from-fn.md",
+    "lineCount": 116
+  },
+  {
+    "index": 33,
+    "title": "CORS, Compression, and Body Limits (tower-http)",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-03-cors-compression-limits.md",
+    "lineCount": 127
+  },
+  {
+    "index": 34,
+    "title": "Request Tracing & Structured Logging (tracing)",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-04-tracing-logging.md",
+    "lineCount": 101
+  },
+  {
+    "index": 35,
+    "title": "Timeouts, Rate Limiting, and Concurrency Limits",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-05-timeouts-rate-limiting.md",
+    "lineCount": 76
+  },
+  {
+    "index": 36,
+    "title": "Serving Static Files & Single Page Applications",
+    "chapter": "6. Middleware & Tower",
+    "isChapterIntro": false,
+    "file": "06-06-static-files-spa.md",
+    "lineCount": 94
+  },
+  {
+    "index": 37,
+    "title": "Security, Auth & Testing",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": true,
+    "file": "07-00-security-auth-testing-intro.md",
+    "lineCount": 144
+  },
+  {
+    "index": 38,
+    "title": "Password Hashing with Argon2",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-01-password-hashing-argon2.md",
+    "lineCount": 100
+  },
+  {
+    "index": 39,
+    "title": "Stateless Authentication with JWT (jsonwebtoken)",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-02-jwt-authentication.md",
+    "lineCount": 148
+  },
+  {
+    "index": 40,
+    "title": "Session-Based Auth & Secure Cookies",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-03-sessions-cookies.md",
+    "lineCount": 93
+  },
+  {
+    "index": 41,
+    "title": "Authorization Middleware & Role-Based Access Control",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-04-rbac-authorization.md",
+    "lineCount": 105
+  },
+  {
+    "index": 42,
+    "title": "Integration Testing Axum with ServiceExt::oneshot",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-05-integration-testing-oneshot.md",
+    "lineCount": 131
+  },
+  {
+    "index": 43,
+    "title": "OpenAPI Documentation with utoipa & Swagger UI",
+    "chapter": "7. Security, Auth & Testing",
+    "isChapterIntro": false,
+    "file": "07-06-openapi-utoipa.md",
+    "lineCount": 107
+  },
+  {
+    "index": 44,
+    "title": "Production Readiness & Deployment",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": true,
+    "file": "08-00-production-intro.md",
+    "lineCount": 133
+  },
+  {
+    "index": 45,
+    "title": "Health Checks, Readiness & Liveness Probes",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": false,
+    "file": "08-01-health-checks.md",
+    "lineCount": 122
+  },
+  {
+    "index": 46,
+    "title": "Metrics & Prometheus Instrumentation",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": false,
+    "file": "08-02-metrics-prometheus.md",
+    "lineCount": 101
+  },
+  {
+    "index": 47,
+    "title": "Multi-Stage Dockerfiles with cargo-chef",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": false,
+    "file": "08-03-docker-cargo-chef.md",
+    "lineCount": 106
+  },
+  {
+    "index": 48,
+    "title": "TLS/HTTPS with axum-server and rustls",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": false,
+    "file": "08-04-tls-axum-server-rustls.md",
+    "lineCount": 78
+  },
+  {
+    "index": 49,
+    "title": "Performance Profiling & Production Checklists",
+    "chapter": "8. Production & Observability",
+    "isChapterIntro": false,
+    "file": "08-05-performance-profiling.md",
+    "lineCount": 112
+  },
+  {
+    "index": 50,
+    "title": "Database Setup for Rust Servers",
+    "chapter": "9. Database Architecture",
+    "isChapterIntro": true,
+    "file": "09-00-database-setup-intro.md",
+    "lineCount": 80
+  },
+  {
+    "index": 51,
+    "title": "Choosing a Database: PostgreSQL vs SQLite vs MySQL",
+    "chapter": "9. Database Architecture",
+    "isChapterIntro": false,
+    "file": "09-01-postgres-vs-sqlite-vs-mysql.md",
+    "lineCount": 63
+  },
+  {
+    "index": 52,
+    "title": "Raw SQL vs Query Builders vs ORMs",
+    "chapter": "9. Database Architecture",
+    "isChapterIntro": false,
+    "file": "09-02-raw-sql-vs-query-builders-vs-orms.md",
+    "lineCount": 133
+  },
+  {
+    "index": 53,
+    "title": "Connection Pooling Explained",
+    "chapter": "9. Database Architecture",
+    "isChapterIntro": false,
+    "file": "09-03-connection-pooling.md",
+    "lineCount": 90
+  },
+  {
+    "index": 54,
+    "title": "Local Database Setup with Docker Compose",
+    "chapter": "9. Database Architecture",
+    "isChapterIntro": false,
+    "file": "09-04-docker-compose-local-db.md",
+    "lineCount": 108
+  },
+  {
+    "index": 55,
+    "title": "PostgreSQL & SQLx Fundamentals",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": true,
+    "file": "10-00-postgres-sqlx-intro.md",
+    "lineCount": 105
+  },
+  {
+    "index": 56,
+    "title": "Installing PostgreSQL & sqlx-cli",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-01-installing-postgres-sqlx-cli.md",
+    "lineCount": 95
+  },
+  {
+    "index": 57,
+    "title": "Configuring DATABASE_URL and .env Safely",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-02-database-url-env.md",
+    "lineCount": 99
+  },
+  {
+    "index": 58,
+    "title": "Creating a PgPool with PgPoolOptions",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-03-creating-pgpool.md",
+    "lineCount": 98
+  },
+  {
+    "index": 59,
+    "title": "Executing Queries with sqlx::query & sqlx::query_as",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-04-sqlx-query-query-as.md",
+    "lineCount": 97
+  },
+  {
+    "index": 60,
+    "title": "Compile-Time Checked Queries (query! & query_as!)",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-05-compile-time-checked-queries.md",
+    "lineCount": 108
+  },
+  {
+    "index": 61,
+    "title": "Offline Mode & .sqlx Metadata for CI/CD",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-06-sqlx-offline-mode.md",
+    "lineCount": 92
+  },
+  {
+    "index": 62,
+    "title": "Mapping PostgreSQL Types to Rust",
+    "chapter": "10. PostgreSQL & SQLx",
+    "isChapterIntro": false,
+    "file": "10-07-mapping-postgres-types.md",
+    "lineCount": 102
+  },
+  {
+    "index": 63,
+    "title": "Schema Migrations & Modeling",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": true,
+    "file": "11-00-migrations-modeling-intro.md",
+    "lineCount": 92
+  },
+  {
+    "index": 64,
+    "title": "Writing Reversible SQL Migrations",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-01-reversible-sql-migrations.md",
+    "lineCount": 102
+  },
+  {
+    "index": 65,
+    "title": "Running Embedded Migrations on Startup",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-02-embedded-migrations.md",
+    "lineCount": 89
+  },
+  {
+    "index": 66,
+    "title": "Designing Relational Schemas: Keys & Indexes",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-03-relational-schema-design.md",
+    "lineCount": 112
+  },
+  {
+    "index": 67,
+    "title": "Timestamps, Soft Deletes & Audit Columns",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-04-timestamps-soft-deletes.md",
+    "lineCount": 121
+  },
+  {
+    "index": 68,
+    "title": "Full-Text Search & GIN Indexes in PostgreSQL",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-05-full-text-search-gin.md",
+    "lineCount": 130
+  },
+  {
+    "index": 69,
+    "title": "Seeding Development & Test Databases",
+    "chapter": "11. Migrations & Data Modeling",
+    "isChapterIntro": false,
+    "file": "11-06-seeding-databases.md",
+    "lineCount": 116
+  },
+  {
+    "index": 70,
+    "title": "Transactions & Database Reliability",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": true,
+    "file": "12-00-transactions-reliability-intro.md",
+    "lineCount": 90
+  },
+  {
+    "index": 71,
+    "title": "Database Transactions with begin() & commit()",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-01-transactions-begin-commit.md",
+    "lineCount": 101
+  },
+  {
+    "index": 72,
+    "title": "Isolation Levels, Locking & Race Conditions",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-02-isolation-levels-locking.md",
+    "lineCount": 106
+  },
+  {
+    "index": 73,
+    "title": "Handling sqlx::Error & Constraint Violations",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-03-sqlx-error-constraints.md",
+    "lineCount": 63
+  },
+  {
+    "index": 74,
+    "title": "Pagination: Offset vs Cursor-Based Pagination",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-04-pagination-offset-cursor.md",
+    "lineCount": 120
+  },
+  {
+    "index": 75,
+    "title": "Batch Inserts & Bulk Operations with UNNEST",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-05-batch-inserts-unnest.md",
+    "lineCount": 109
+  },
+  {
+    "index": 76,
+    "title": "Avoiding N+1 Queries with Joins and IN Clauses",
+    "chapter": "12. Transactions & Concurrency",
+    "isChapterIntro": false,
+    "file": "12-06-avoiding-n-plus-one.md",
+    "lineCount": 131
+  },
+  {
+    "index": 77,
+    "title": "Integrating Databases with Axum",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": true,
+    "file": "13-00-axum-db-integration-intro.md",
+    "lineCount": 94
+  },
+  {
+    "index": 78,
+    "title": "Injecting PgPool into Axum AppState",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": false,
+    "file": "13-01-injecting-pgpool-appstate.md",
+    "lineCount": 106
+  },
+  {
+    "index": 79,
+    "title": "Repository Pattern vs Direct Queries in Handlers",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": false,
+    "file": "13-02-repository-pattern-vs-handlers.md",
+    "lineCount": 126
+  },
+  {
+    "index": 80,
+    "title": "Building a Complete CRUD REST API with Axum + SQLx",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": false,
+    "file": "13-03-complete-crud-rest-api.md",
+    "lineCount": 166
+  },
+  {
+    "index": 81,
+    "title": "Database Health Checks & Graceful Pool Shutdown",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": false,
+    "file": "13-04-db-health-checks-shutdown.md",
+    "lineCount": 137
+  },
+  {
+    "index": 82,
+    "title": "Request-Scoped Transactions & Context",
+    "chapter": "13. Axum + DB Integration",
+    "isChapterIntro": false,
+    "file": "13-05-request-scoped-transactions.md",
+    "lineCount": 79
+  },
+  {
+    "index": 83,
+    "title": "Alternative Stacks: SQLite, Diesel & SeaORM",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": true,
+    "file": "14-00-alternatives-intro.md",
+    "lineCount": 118
+  },
+  {
+    "index": 84,
+    "title": "Embedded SQLite with sqlx (WAL Mode & Pragmas)",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-01-embedded-sqlite-wal.md",
+    "lineCount": 76
+  },
+  {
+    "index": 85,
+    "title": "Litestream & Production SQLite Backups",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-02-litestream-sqlite-backups.md",
+    "lineCount": 97
+  },
+  {
+    "index": 86,
+    "title": "Getting Started with diesel & diesel-async",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-03-diesel-diesel-async.md",
+    "lineCount": 147
+  },
+  {
+    "index": 87,
+    "title": "Type-Safe Queries & Migrations with Diesel",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-04-diesel-queries-migrations.md",
+    "lineCount": 121
+  },
+  {
+    "index": 88,
+    "title": "Getting Started with SeaORM & ActiveModel",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-05-seaorm-activemodel.md",
+    "lineCount": 96
+  },
+  {
+    "index": 89,
+    "title": "Choosing Between sqlx, diesel, and SeaORM",
+    "chapter": "14. SQLite, Diesel & SeaORM",
+    "isChapterIntro": false,
+    "file": "14-06-choosing-sqlx-diesel-seaorm.md",
+    "lineCount": 127
+  },
+  {
+    "index": 90,
+    "title": "Testing, Caching & Operations",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": true,
+    "file": "15-00-testing-caching-ops-intro.md",
+    "lineCount": 94
+  },
+  {
+    "index": 91,
+    "title": "Testing Database Code with #[sqlx::test]",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-01-sqlx-test-macro.md",
+    "lineCount": 70
+  },
+  {
+    "index": 92,
+    "title": "Ephemeral Test Databases with testcontainers",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-02-testcontainers-ephemeral-db.md",
+    "lineCount": 88
+  },
+  {
+    "index": 93,
+    "title": "Adding Redis Caching with fred or redis-rs",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-03-redis-caching.md",
+    "lineCount": 118
+  },
+  {
+    "index": 94,
+    "title": "Read Replicas & Connection Pool Sizing",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-04-read-replicas-pool-sizing.md",
+    "lineCount": 84
+  },
+  {
+    "index": 95,
+    "title": "Query Performance Analysis with EXPLAIN ANALYZE",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-05-explain-analyze.md",
+    "lineCount": 82
+  },
+  {
+    "index": 96,
+    "title": "Connection Security: TLS/SSL & Least-Privilege Roles",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-06-db-tls-least-privilege.md",
+    "lineCount": 98
+  },
+  {
+    "index": 97,
+    "title": "Automated Backups, PITR & Restores",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-07-backups-pitr.md",
+    "lineCount": 90
+  },
+  {
+    "index": 98,
+    "title": "Zero-Downtime Schema Migrations in Production",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-08-zero-downtime-migrations.md",
+    "lineCount": 106
+  },
+  {
+    "index": 99,
+    "title": "Open-Source Resources & Reference Links",
+    "chapter": "15. Testing, Caching & Ops",
+    "isChapterIntro": false,
+    "file": "15-09-open-source-resources.md",
+    "lineCount": 79
+  }
+]

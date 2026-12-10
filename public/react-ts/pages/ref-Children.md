@@ -1,0 +1,892 @@
+# Children
+
+> **In this page:**
+> - Learn how to inspect, count, and transform the children prop using React's `Children` API.
+> - Understand the caveats and limitations of manipulating children.
+> - Explore robust, recommended alternatives like compound components and data props.
+
+> **Common Pitfall:**
+> Using `Children` is uncommon and can lead to fragile code. [See common alternatives.](#alternatives)
+
+> **Note:**
+> `Children` lets you manipulate and transform the JSX you received as the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children).
+
+```tsx
+import { Children } from 'react';
+
+const mappedChildren = Children.map(children, child =>
+  <div className="Row">
+    {child}
+  </div>
+);
+```
+
+---
+
+## Reference
+
+### `Children.count(children)`
+
+Call `Children.count(children)` to count the number of children in the `children` data structure.
+
+```tsx src/RowList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+function RowList({ children }: RowListProps) {
+  return (
+    <>
+      <h1>Total rows: {Children.count(children)}</h1>
+      {/* ... */}
+    </>
+  );
+}
+```
+
+[See more examples below.](#counting-children)
+
+#### Parameters
+
+* `children`: The value of the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) received by your component.
+
+#### Returns
+
+The number of nodes inside these `children`.
+
+#### Caveats
+
+- Empty nodes (`null`, `undefined`, and Booleans), strings, numbers, and [React elements](/reference/react/createElement) count as individual nodes. Arrays don't count as individual nodes, but their children do. **The traversal does not go deeper than React elements:** they don't get rendered, and their children aren't traversed. [Fragments](/reference/react/Fragment) don't get traversed.
+
+---
+
+### `Children.forEach(children, fn, thisArg?)`
+
+Call `Children.forEach(children, fn, thisArg?)` to run some code for each child in the `children` data structure.
+
+```tsx src/RowList.tsx active
+import { Children, ReactNode, ReactElement } from 'react';
+
+interface SeparatorListProps {
+  children?: ReactNode;
+}
+
+function SeparatorList({ children }: SeparatorListProps) {
+  const result: ReactNode[] = [];
+  Children.forEach(children, (child, index) => {
+    result.push(child);
+    result.push(<hr key={index} />);
+  });
+  // ...
+}
+```
+
+[See more examples below.](#running-some-code-for-each-child)
+
+#### Parameters
+
+* `children`: The value of the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) received by your component.
+* `fn`: The function you want to run for each child, similar to the [array `forEach` method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) callback. It will be called with the child as the first argument and its index as the second argument. The index starts at `0` and increments on each call.
+* **optional** `thisArg`: The [`this` value](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) with which the `fn` function should be called. If omitted, it's `undefined`.
+
+#### Returns
+
+`Children.forEach` returns `undefined`.
+
+#### Caveats
+
+- Empty nodes (`null`, `undefined`, and Booleans), strings, numbers, and [React elements](/reference/react/createElement) count as individual nodes. Arrays don't count as individual nodes, but their children do. **The traversal does not go deeper than React elements:** they don't get rendered, and their children aren't traversed. [Fragments](/reference/react/Fragment) don't get traversed.
+
+---
+
+### `Children.map(children, fn, thisArg?)`
+
+Call `Children.map(children, fn, thisArg?)` to map or transform each child in the `children` data structure.
+
+```tsx src/RowList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {Children.map(children, child =>
+        <div className="Row">
+          {child}
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+[See more examples below.](#transforming-children)
+
+#### Parameters
+
+* `children`: The value of the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) received by your component.
+* `fn`: The mapping function, similar to the [array `map` method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) callback. It will be called with the child as the first argument and its index as the second argument. The index starts at `0` and increments on each call. You need to return a React node from this function. This may be an empty node (`null`, `undefined`, or a Boolean), a string, a number, a React element, or an array of other React nodes.
+* **optional** `thisArg`: The [`this` value](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) with which the `fn` function should be called. If omitted, it's `undefined`.
+
+#### Returns
+
+If `children` is `null` or `undefined`, returns the same value.
+
+Otherwise, returns a flat array consisting of the nodes you've returned from the `fn` function. The returned array will contain all nodes you returned except for `null` and `undefined`.
+
+#### Caveats
+
+- Empty nodes (`null`, `undefined`, and Booleans), strings, numbers, and [React elements](/reference/react/createElement) count as individual nodes. Arrays don't count as individual nodes, but their children do. **The traversal does not go deeper than React elements:** they don't get rendered, and their children aren't traversed. [Fragments](/reference/react/Fragment) don't get traversed.
+
+- If you return an element or an array of elements with keys from `fn`, **the returned elements' keys will be automatically combined with the key of the corresponding original item from `children`.** When you return multiple elements from `fn` in an array, their keys only need to be unique locally amongst each other.
+
+---
+
+### `Children.only(children)`
+
+Call `Children.only(children)` to assert that `children` represent a single React element.
+
+```tsx
+import { Children, ReactNode } from 'react';
+
+interface BoxProps {
+  children?: ReactNode;
+}
+
+function Box({ children }: BoxProps) {
+  const element = Children.only(children);
+  // ...
+}
+```
+
+#### Parameters
+
+* `children`: The value of the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) received by your component.
+
+#### Returns
+
+If `children` [is a valid element,](/reference/react/isValidElement) returns that element.
+
+Otherwise, throws an error.
+
+#### Caveats
+
+- This method always **throws if you pass an array (such as the return value of `Children.map`) as `children`.** In other words, it enforces that `children` is a single React element, not that it's an array with a single element.
+
+---
+
+### `Children.toArray(children)`
+
+Call `Children.toArray(children)` to create an array out of the `children` data structure.
+
+```tsx src/ReversedList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface ReversedListProps {
+  children?: ReactNode;
+}
+
+export default function ReversedList({ children }: ReversedListProps) {
+  const result = Children.toArray(children);
+  result.reverse();
+  // ...
+}
+```
+
+#### Parameters
+
+* `children`: The value of the [`children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) received by your component.
+
+#### Returns
+
+Returns a flat array of elements in `children`.
+
+#### Caveats
+
+- Empty nodes (`null`, `undefined`, and Booleans) will be omitted in the returned array. **The returned elements' keys will be calculated from the original elements' keys and their level of nesting and position.** This ensures that flattening the array does not introduce changes in behavior.
+
+---
+
+## Usage
+
+### Transforming children
+
+To transform the children JSX that your component [receives as the `children` prop,](/learn/passing-props-to-a-component#passing-jsx-as-children) call `Children.map`:
+
+```tsx
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {Children.map(children, child =>
+        <div className="Row">
+          {child}
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+In the example above, the `RowList` wraps every child it receives into a `<div className="Row">` container. For example, let's say the parent component passes three `<p>` tags as the `children` prop to `RowList`:
+
+```tsx
+<RowList>
+  <p>This is the first item.</p>
+  <p>This is the second item.</p>
+  <p>This is the third item.</p>
+</RowList>
+```
+
+Then, with the `RowList` implementation above, the final rendered result will look like this:
+
+```tsx
+<div className="RowList">
+  <div className="Row">
+    <p>This is the first item.</p>
+  </div>
+  <div className="Row">
+    <p>This is the second item.</p>
+  </div>
+  <div className="Row">
+    <p>This is the third item.</p>
+  </div>
+</div>
+```
+
+`Children.map` is similar to [transforming arrays with `map()`.](/learn/rendering-lists) The difference is that the `children` data structure is considered *opaque*. This means that even if it's sometimes an array, you should not assume it's an array or any other particular data type. This is why you should use `Children.map` if you need to transform it.
+
+```tsx
+import RowList from './RowList.js';
+
+export default function App() {
+  return (
+    <RowList>
+      <p>This is the first item.</p>
+      <p>This is the second item.</p>
+      <p>This is the third item.</p>
+    </RowList>
+  );
+}
+```
+
+```tsx src/RowList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+export default function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {Children.map(children, child =>
+        <div className="Row">
+          {child}
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+> **Deep Dive:**
+> #### Why is the children prop not always an array?
+> 
+> In React, the `children` prop is considered an *opaque* data structure. This means that you shouldn't rely on how it is structured. To transform, filter, or count children, you should use the `Children` methods.
+> 
+> In practice, the `children` data structure is often represented as an array internally. However, if there is only a single child, then React won't create an extra array since this would lead to unnecessary memory overhead. As long as you use the `Children` methods instead of directly introspecting the `children` prop, your code will not break even if React changes how the data structure is actually implemented.
+> 
+> Even when `children` is an array, `Children.map` has useful special behavior. For example, `Children.map` combines the [keys](/learn/rendering-lists#keeping-list-items-in-order-with-key) on the returned elements with the keys on the `children` you've passed to it. This ensures the original JSX children don't "lose" keys even if they get wrapped like in the example above.
+
+> **Common Pitfall:**
+> The `children` data structure **does not include rendered output** of the components you pass as JSX. In the example below, the `children` received by the `RowList` only contains two items rather than three:
+> 
+> 1. `<p>This is the first item.</p>`
+> 2. `<MoreRows />`
+> 
+> This is why only two row wrappers are generated in this example:
+
+```tsx
+import RowList from './RowList.js';
+
+export default function App() {
+  return (
+    <RowList>
+      <p>This is the first item.</p>
+      <MoreRows />
+    </RowList>
+  );
+}
+
+function MoreRows() {
+  return (
+    <>
+      <p>This is the second item.</p>
+      <p>This is the third item.</p>
+    </>
+  );
+}
+```
+
+```tsx src/RowList.tsx
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+export default function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {Children.map(children, child =>
+        <div className="Row">
+          {child}
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+> **Common Pitfall:**
+> **There is no way to get the rendered output of an inner component** like `<MoreRows />` when manipulating `children`. This is why [it's usually better to use one of the alternative solutions.](#alternatives)
+
+---
+
+### Running some code for each child
+
+Call `Children.forEach` to iterate over each child in the `children` data structure. It does not return any value and is similar to the [array `forEach` method.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) You can use it to run custom logic like constructing your own array.
+
+```tsx
+import SeparatorList from './SeparatorList.js';
+
+export default function App() {
+  return (
+    <SeparatorList>
+      <p>This is the first item.</p>
+      <p>This is the second item.</p>
+      <p>This is the third item.</p>
+    </SeparatorList>
+  );
+}
+```
+
+```tsx src/SeparatorList.tsx active
+import { Children, ReactNode, ReactElement } from 'react';
+
+interface SeparatorListProps {
+  children?: ReactNode;
+}
+
+export default function SeparatorList({ children }: SeparatorListProps) {
+  const result: ReactNode[] = [];
+  Children.forEach(children, (child, index) => {
+    result.push(child);
+    result.push(<hr key={index} />);
+  });
+  result.pop(); // Remove the last separator
+  return result;
+}
+```
+
+> **Common Pitfall:**
+> As mentioned earlier, there is no way to get the rendered output of an inner component when manipulating `children`. This is why [it's usually better to use one of the alternative solutions.](#alternatives)
+
+---
+
+### Counting children
+
+Call `Children.count(children)` to calculate the number of children.
+
+```tsx
+import RowList from './RowList.js';
+
+export default function App() {
+  return (
+    <RowList>
+      <p>This is the first item.</p>
+      <p>This is the second item.</p>
+      <p>This is the third item.</p>
+    </RowList>
+  );
+}
+```
+
+```tsx src/RowList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+export default function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      <h1 className="RowListHeader">
+        Total rows: {Children.count(children)}
+      </h1>
+      {Children.map(children, child =>
+        <div className="Row">
+          {child}
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.RowListHeader {
+  padding-top: 5px;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+> **Common Pitfall:**
+> As mentioned earlier, there is no way to get the rendered output of an inner component when manipulating `children`. This is why [it's usually better to use one of the alternative solutions.](#alternatives)
+
+---
+
+### Converting children to an array
+
+Call `Children.toArray(children)` to turn the `children` data structure into a regular JavaScript array. This lets you manipulate the array with built-in array methods like [`filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter), [`sort`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort), or [`reverse`.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
+
+```tsx
+import ReversedList from './ReversedList.js';
+
+export default function App() {
+  return (
+    <ReversedList>
+      <p>This is the first item.</p>
+      <p>This is the second item.</p>
+      <p>This is the third item.</p>
+    </ReversedList>
+  );
+}
+```
+
+```tsx src/ReversedList.tsx active
+import { Children, ReactNode } from 'react';
+
+interface ReversedListProps {
+  children?: ReactNode;
+}
+
+export default function ReversedList({ children }: ReversedListProps) {
+  const result = Children.toArray(children);
+  result.reverse();
+  return result;
+}
+```
+
+> **Common Pitfall:**
+> As mentioned earlier, there is no way to get the rendered output of an inner component when manipulating `children`. This is why [it's usually better to use one of the alternative solutions.](#alternatives)
+
+---
+
+## Alternatives
+
+> **Note:**
+> This section describes alternatives to the `Children` API (with capital `C`) that's imported like this:
+> 
+> ```tsx
+> import { Children } from 'react';
+> ```
+> 
+> Don't confuse it with [using the `children` prop](/learn/passing-props-to-a-component#passing-jsx-as-children) (lowercase `c`), which is good and encouraged.
+
+### Exposing multiple components
+
+Manipulating children with the `Children` methods often leads to fragile code. When you pass children to a component in JSX, you don't usually expect the component to manipulate or transform the individual children.
+
+When you can, try to avoid using the `Children` methods. For example, if you want every child of `RowList` to be wrapped in `<div className="Row">`, export a `Row` component, and manually wrap every row into it like this:
+
+```tsx
+import { RowList, Row } from './RowList.js';
+
+export default function App() {
+  return (
+    <RowList>
+      <Row>
+        <p>This is the first item.</p>
+      </Row>
+      <Row>
+        <p>This is the second item.</p>
+      </Row>
+      <Row>
+        <p>This is the third item.</p>
+      </Row>
+    </RowList>
+  );
+}
+```
+
+```tsx src/RowList.tsx
+import { ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+interface RowProps {
+  children?: ReactNode;
+}
+
+export function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {children}
+    </div>
+  );
+}
+
+export function Row({ children }: RowProps) {
+  return (
+    <div className="Row">
+      {children}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+Unlike using `Children.map`, this approach does not wrap every child automatically. **However, this approach has a significant benefit compared to the [earlier example with `Children.map`](#transforming-children) because it works even if you keep extracting more components.** For example, it still works if you extract your own `MoreRows` component:
+
+```tsx
+import { RowList, Row } from './RowList.js';
+import { ReactNode } from 'react';
+
+export default function App() {
+  return (
+    <RowList>
+      <Row>
+        <p>This is the first item.</p>
+      </Row>
+      <MoreRows />
+    </RowList>
+  );
+}
+
+function MoreRows() {
+  return (
+    <>
+      <Row>
+        <p>This is the second item.</p>
+      </Row>
+      <Row>
+        <p>This is the third item.</p>
+      </Row>
+    </>
+  );
+}
+```
+
+```tsx src/RowList.tsx
+import { ReactNode } from 'react';
+
+interface RowListProps {
+  children?: ReactNode;
+}
+
+interface RowProps {
+  children?: ReactNode;
+}
+
+export function RowList({ children }: RowListProps) {
+  return (
+    <div className="RowList">
+      {children}
+    </div>
+  );
+}
+
+export function Row({ children }: RowProps) {
+  return (
+    <div className="Row">
+      {children}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+This wouldn't work with `Children.map` because it would "see" `<MoreRows />` as a single child (and a single row).
+
+---
+
+### Accepting an array of objects as a prop
+
+You can also explicitly pass an array as a prop. For example, this `RowList` accepts a `rows` array as a prop:
+
+```tsx
+import { RowList, Row } from './RowList.js';
+import { ReactNode } from 'react';
+
+export default function App() {
+  return (
+    <RowList rows={[
+      { id: 'first', content: <p>This is the first item.</p> },
+      { id: 'second', content: <p>This is the second item.</p> },
+      { id: 'third', content: <p>This is the third item.</p> }
+    ]} />
+  );
+}
+```
+
+```tsx src/RowList.tsx
+import { ReactNode } from 'react';
+
+interface RowItem {
+  id: string;
+  content: ReactNode;
+}
+
+interface RowListProps {
+  rows: RowItem[];
+}
+
+export function RowList({ rows }: RowListProps) {
+  return (
+    <div className="RowList">
+      {rows.map(row => (
+        <div className="Row" key={row.id}>
+          {row.content}
+        </div>
+      ))}
+    </div>
+  );
+}
+```
+
+```css
+.RowList {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid grey;
+  padding: 5px;
+}
+
+.Row {
+  border: 2px dashed black;
+  padding: 5px;
+  margin: 5px;
+}
+```
+
+Since `rows` is a regular JavaScript array, the `RowList` component can use built-in array methods like [`map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) on it.
+
+This pattern is especially useful when you want to be able to pass more information as structured data together with children. In the below example, the `TabSwitcher` component receives an array of objects as the `tabs` prop:
+
+```tsx
+import TabSwitcher from './TabSwitcher.js';
+
+export default function App() {
+  return (
+    <TabSwitcher tabs={[
+      {
+        id: 'first',
+        header: 'First',
+        content: <p>This is the first item.</p>
+      },
+      {
+        id: 'second',
+        header: 'Second',
+        content: <p>This is the second item.</p>
+      },
+      {
+        id: 'third',
+        header: 'Third',
+        content: <p>This is the third item.</p>
+      }
+    ]} />
+  );
+}
+```
+
+```tsx src/TabSwitcher.tsx
+import { useState, ReactNode } from 'react';
+
+interface TabItem {
+  id: string;
+  header: string;
+  content: ReactNode;
+}
+
+interface TabSwitcherProps {
+  tabs: TabItem[];
+}
+
+export default function TabSwitcher({ tabs }: TabSwitcherProps) {
+  const [selectedId, setSelectedId] = useState(tabs[0].id);
+  const selectedTab = tabs.find(tab => tab.id === selectedId);
+  return (
+    <>
+      {tabs.map(tab => (
+        <button
+          key={tab.id}
+          onClick={() => setSelectedId(tab.id)}
+        >
+          {tab.header}
+        </button>
+      ))}
+      <hr />
+      {selectedTab && (
+        <div key={selectedId}>
+          <h3>{selectedTab.header}</h3>
+          {selectedTab.content}
+        </div>
+      )}
+    </>
+  );
+}
+```
+
+Unlike passing the children as JSX, this approach lets you associate some extra data like `header` with each item. Because you are working with the `tabs` directly, and it is an array, you do not need the `Children` methods.
+
+---
+
+### Calling a render prop to customize rendering
+
+Instead of producing JSX for every single item, you can also pass a function that returns JSX, and call that function when necessary. In this example, the `App` component passes a `renderContent` function to the `TabSwitcher` component. The `TabSwitcher` component calls `renderContent` only for the selected tab:
+
+```tsx
+import TabSwitcher from './TabSwitcher.js';
+
+export default function App() {
+  return (
+    <TabSwitcher
+      tabs={['first', 'second', 'third']}
+      renderContent={tab => <p>This is the {tab} item.</p>}
+    />
+  );
+}
+```
+
+```tsx src/TabSwitcher.tsx
+import { useState, ReactNode } from 'react';
+
+interface TabSwitcherProps {
+  tabs: string[];
+  renderContent: (tab: string) => ReactNode;
+}
+
+export default function TabSwitcher({ tabs, renderContent }: TabSwitcherProps) {
+  const [selectedTab, setSelectedTab] = useState(tabs[0]);
+  return (
+    <>
+      {tabs.map(tab => (
+        <button
+          key={tab}
+          onClick={() => setSelectedTab(tab)}
+        >
+          {tab}
+        </button>
+      ))}
+      <hr />
+      <div>
+        {renderContent(selectedTab)}
+      </div>
+    </>
+  );
+}
+```
+
+```css
+button {
+  margin-right: 5px;
+  padding: 5px 10px;
+}
+```
+
+This gives you full flexibility without having to inspect or transform opaque `children` data structures.
+
+## Key Takeaways
+
+- React's `Children` API provides utilities (`count`, `forEach`, `map`, `only`, `toArray`) for working with the opaque `children` prop.
+- Manipulating children can lead to fragile code because it cannot see inside rendered child components.
+- Whenever possible, prefer clean alternatives like compound components (exporting multiple components like `RowList` and `Row`) or passing structured data (arrays of objects or render props) as props instead of manipulating JSX children.
+- TypeScript interfaces and types (such as `ReactNode`) ensure type safety when working with components and children.

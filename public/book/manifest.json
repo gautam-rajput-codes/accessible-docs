@@ -1,0 +1,890 @@
+[
+  {
+    "index": 0,
+    "title": "The Rust Programming Language",
+    "chapter": "The Rust Programming Language",
+    "isChapterIntro": true,
+    "file": "title-page.md",
+    "lineCount": 30
+  },
+  {
+    "index": 1,
+    "title": "Foreword",
+    "chapter": "Foreword",
+    "isChapterIntro": true,
+    "file": "foreword.md",
+    "lineCount": 51
+  },
+  {
+    "index": 2,
+    "title": "Introduction",
+    "chapter": "Introduction",
+    "isChapterIntro": true,
+    "file": "ch00-00-introduction.md",
+    "lineCount": 201
+  },
+  {
+    "index": 3,
+    "title": "Getting Started",
+    "chapter": "Getting Started",
+    "isChapterIntro": true,
+    "file": "ch01-00-getting-started.md",
+    "lineCount": 8
+  },
+  {
+    "index": 4,
+    "title": "Installation",
+    "chapter": "Getting Started",
+    "isChapterIntro": false,
+    "file": "ch01-01-installation.md",
+    "lineCount": 185
+  },
+  {
+    "index": 5,
+    "title": "Hello, World!",
+    "chapter": "Getting Started",
+    "isChapterIntro": false,
+    "file": "ch01-02-hello-world.md",
+    "lineCount": 214
+  },
+  {
+    "index": 6,
+    "title": "Hello, Cargo!",
+    "chapter": "Getting Started",
+    "isChapterIntro": false,
+    "file": "ch01-03-hello-cargo.md",
+    "lineCount": 261
+  },
+  {
+    "index": 7,
+    "title": "Programming a Guessing Game",
+    "chapter": "Programming a Guessing Game",
+    "isChapterIntro": true,
+    "file": "ch02-00-guessing-game-tutorial.md",
+    "lineCount": 1144
+  },
+  {
+    "index": 8,
+    "title": "Common Programming Concepts",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": true,
+    "file": "ch03-00-common-programming-concepts.md",
+    "lineCount": 23
+  },
+  {
+    "index": 9,
+    "title": "Variables and Mutability",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": false,
+    "file": "ch03-01-variables-and-mutability.md",
+    "lineCount": 253
+  },
+  {
+    "index": 10,
+    "title": "Data Types",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": false,
+    "file": "ch03-02-data-types.md",
+    "lineCount": 476
+  },
+  {
+    "index": 11,
+    "title": "Functions",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": false,
+    "file": "ch03-03-how-functions-work.md",
+    "lineCount": 362
+  },
+  {
+    "index": 12,
+    "title": "Comments",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": false,
+    "file": "ch03-04-comments.md",
+    "lineCount": 50
+  },
+  {
+    "index": 13,
+    "title": "Control Flow",
+    "chapter": "Common Programming Concepts",
+    "isChapterIntro": false,
+    "file": "ch03-05-control-flow.md",
+    "lineCount": 562
+  },
+  {
+    "index": 14,
+    "title": "Understanding Ownership",
+    "chapter": "Understanding Ownership",
+    "isChapterIntro": true,
+    "file": "ch04-00-understanding-ownership.md",
+    "lineCount": 7
+  },
+  {
+    "index": 15,
+    "title": "What is Ownership?",
+    "chapter": "Understanding Ownership",
+    "isChapterIntro": false,
+    "file": "ch04-01-what-is-ownership.md",
+    "lineCount": 631
+  },
+  {
+    "index": 16,
+    "title": "References and Borrowing",
+    "chapter": "Understanding Ownership",
+    "isChapterIntro": false,
+    "file": "ch04-02-references-and-borrowing.md",
+    "lineCount": 400
+  },
+  {
+    "index": 17,
+    "title": "The Slice Type",
+    "chapter": "Understanding Ownership",
+    "isChapterIntro": false,
+    "file": "ch04-03-slices.md",
+    "lineCount": 414
+  },
+  {
+    "index": 18,
+    "title": "Using Structs to Structure Related Data",
+    "chapter": "Using Structs to Structure Related Data",
+    "isChapterIntro": true,
+    "file": "ch05-00-structs.md",
+    "lineCount": 14
+  },
+  {
+    "index": 19,
+    "title": "Defining and Instantiating Structs",
+    "chapter": "Using Structs to Structure Related Data",
+    "isChapterIntro": false,
+    "file": "ch05-01-defining-structs.md",
+    "lineCount": 374
+  },
+  {
+    "index": 20,
+    "title": "An Example Program Using Structs",
+    "chapter": "Using Structs to Structure Related Data",
+    "isChapterIntro": false,
+    "file": "ch05-02-example-structs.md",
+    "lineCount": 388
+  },
+  {
+    "index": 21,
+    "title": "Methods",
+    "chapter": "Using Structs to Structure Related Data",
+    "isChapterIntro": false,
+    "file": "ch05-03-method-syntax.md",
+    "lineCount": 338
+  },
+  {
+    "index": 22,
+    "title": "Enums and Pattern Matching",
+    "chapter": "Enums and Pattern Matching",
+    "isChapterIntro": true,
+    "file": "ch06-00-enums.md",
+    "lineCount": 11
+  },
+  {
+    "index": 23,
+    "title": "Defining an Enum",
+    "chapter": "Enums and Pattern Matching",
+    "isChapterIntro": false,
+    "file": "ch06-01-defining-an-enum.md",
+    "lineCount": 419
+  },
+  {
+    "index": 24,
+    "title": "The `match` Control Flow Construct",
+    "chapter": "Enums and Pattern Matching",
+    "isChapterIntro": false,
+    "file": "ch06-02-match.md",
+    "lineCount": 371
+  },
+  {
+    "index": 25,
+    "title": "Concise Control Flow with `if let` and `let...else`",
+    "chapter": "Enums and Pattern Matching",
+    "isChapterIntro": false,
+    "file": "ch06-03-if-let.md",
+    "lineCount": 203
+  },
+  {
+    "index": 26,
+    "title": "Packages, Crates, and Modules",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": true,
+    "file": "ch07-00-managing-growing-projects-with-packages-crates-and-modules.md",
+    "lineCount": 52
+  },
+  {
+    "index": 27,
+    "title": "Packages and Crates",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": false,
+    "file": "ch07-01-packages-and-crates.md",
+    "lineCount": 72
+  },
+  {
+    "index": 28,
+    "title": "Control Scope and Privacy with Modules",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": false,
+    "file": "ch07-02-defining-modules-to-control-scope-and-privacy.md",
+    "lineCount": 202
+  },
+  {
+    "index": 29,
+    "title": "Paths for Referring to an Item in the Module Tree",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": false,
+    "file": "ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md",
+    "lineCount": 420
+  },
+  {
+    "index": 30,
+    "title": "Bringing Paths Into Scope with the `use` Keyword",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": false,
+    "file": "ch07-04-bringing-paths-into-scope-with-the-use-keyword.md",
+    "lineCount": 415
+  },
+  {
+    "index": 31,
+    "title": "Separating Modules into Different Files",
+    "chapter": "Packages, Crates, and Modules",
+    "isChapterIntro": false,
+    "file": "ch07-05-separating-modules-into-different-files.md",
+    "lineCount": 137
+  },
+  {
+    "index": 32,
+    "title": "Common Collections",
+    "chapter": "Common Collections",
+    "isChapterIntro": true,
+    "file": "ch08-00-common-collections.md",
+    "lineCount": 25
+  },
+  {
+    "index": 33,
+    "title": "Storing Lists of Values with Vectors",
+    "chapter": "Common Collections",
+    "isChapterIntro": false,
+    "file": "ch08-01-vectors.md",
+    "lineCount": 318
+  },
+  {
+    "index": 34,
+    "title": "Storing UTF-8 Encoded Text with Strings",
+    "chapter": "Common Collections",
+    "isChapterIntro": false,
+    "file": "ch08-02-strings.md",
+    "lineCount": 506
+  },
+  {
+    "index": 35,
+    "title": "Storing Keys with Associated Values in Hash Maps",
+    "chapter": "Common Collections",
+    "isChapterIntro": false,
+    "file": "ch08-03-hash-maps.md",
+    "lineCount": 308
+  },
+  {
+    "index": 36,
+    "title": "Error Handling",
+    "chapter": "Error Handling",
+    "isChapterIntro": true,
+    "file": "ch09-00-error-handling.md",
+    "lineCount": 24
+  },
+  {
+    "index": 37,
+    "title": "Unrecoverable Errors with `panic!`",
+    "chapter": "Error Handling",
+    "isChapterIntro": false,
+    "file": "ch09-01-unrecoverable-errors-with-panic.md",
+    "lineCount": 190
+  },
+  {
+    "index": 38,
+    "title": "Recoverable Errors with `Result`",
+    "chapter": "Error Handling",
+    "isChapterIntro": false,
+    "file": "ch09-02-recoverable-errors-with-result.md",
+    "lineCount": 663
+  },
+  {
+    "index": 39,
+    "title": "To `panic!` or Not to `panic!`",
+    "chapter": "Error Handling",
+    "isChapterIntro": false,
+    "file": "ch09-03-to-panic-or-not-to-panic.md",
+    "lineCount": 271
+  },
+  {
+    "index": 40,
+    "title": "Generic Types, Traits, and Lifetimes",
+    "chapter": "Generic Types, Traits, and Lifetimes",
+    "isChapterIntro": true,
+    "file": "ch10-00-generics.md",
+    "lineCount": 173
+  },
+  {
+    "index": 41,
+    "title": "Generic Data Types",
+    "chapter": "Generic Types, Traits, and Lifetimes",
+    "isChapterIntro": false,
+    "file": "ch10-01-syntax.md",
+    "lineCount": 468
+  },
+  {
+    "index": 42,
+    "title": "Defining Shared Behavior with Traits",
+    "chapter": "Generic Types, Traits, and Lifetimes",
+    "isChapterIntro": false,
+    "file": "ch10-02-traits.md",
+    "lineCount": 535
+  },
+  {
+    "index": 43,
+    "title": "Validating References with Lifetimes",
+    "chapter": "Generic Types, Traits, and Lifetimes",
+    "isChapterIntro": false,
+    "file": "ch10-03-lifetime-syntax.md",
+    "lineCount": 796
+  },
+  {
+    "index": 44,
+    "title": "Writing Automated Tests",
+    "chapter": "Writing Automated Tests",
+    "isChapterIntro": true,
+    "file": "ch11-00-testing.md",
+    "lineCount": 34
+  },
+  {
+    "index": 45,
+    "title": "How to Write Tests",
+    "chapter": "Writing Automated Tests",
+    "isChapterIntro": false,
+    "file": "ch11-01-writing-tests.md",
+    "lineCount": 1014
+  },
+  {
+    "index": 46,
+    "title": "Controlling How Tests Are Run",
+    "chapter": "Writing Automated Tests",
+    "isChapterIntro": false,
+    "file": "ch11-02-running-tests.md",
+    "lineCount": 371
+  },
+  {
+    "index": 47,
+    "title": "Test Organization",
+    "chapter": "Writing Automated Tests",
+    "isChapterIntro": false,
+    "file": "ch11-03-test-organization.md",
+    "lineCount": 370
+  },
+  {
+    "index": 48,
+    "title": "An I/O Project: Building a Command Line Program",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": true,
+    "file": "ch12-00-an-io-project.md",
+    "lineCount": 48
+  },
+  {
+    "index": 49,
+    "title": "Accepting Command Line Arguments",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-01-accepting-command-line-arguments.md",
+    "lineCount": 167
+  },
+  {
+    "index": 50,
+    "title": "Reading a File",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-02-reading-a-file.md",
+    "lineCount": 90
+  },
+  {
+    "index": 51,
+    "title": "Refactoring to Improve Modularity and Error Handling",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-03-improving-error-handling-and-modularity.md",
+    "lineCount": 695
+  },
+  {
+    "index": 52,
+    "title": "Adding Functionality with Test Driven Development",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-04-testing-the-librarys-functionality.md",
+    "lineCount": 304
+  },
+  {
+    "index": 53,
+    "title": "Working with Environment Variables",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-05-working-with-environment-variables.md",
+    "lineCount": 313
+  },
+  {
+    "index": 54,
+    "title": "Redirecting Errors to Standard Error",
+    "chapter": "An I/O Project: Building a Command Line Program",
+    "isChapterIntro": false,
+    "file": "ch12-06-writing-to-stderr-instead-of-stdout.md",
+    "lineCount": 124
+  },
+  {
+    "index": 55,
+    "title": "Functional Language Features: Iterators and Closures",
+    "chapter": "Functional Language Features: Iterators and Closures",
+    "isChapterIntro": true,
+    "file": "ch13-00-functional-features.md",
+    "lineCount": 24
+  },
+  {
+    "index": 56,
+    "title": "Closures",
+    "chapter": "Functional Language Features: Iterators and Closures",
+    "isChapterIntro": false,
+    "file": "ch13-01-closures.md",
+    "lineCount": 650
+  },
+  {
+    "index": 57,
+    "title": "Processing a Series of Items with Iterators",
+    "chapter": "Functional Language Features: Iterators and Closures",
+    "isChapterIntro": false,
+    "file": "ch13-02-iterators.md",
+    "lineCount": 326
+  },
+  {
+    "index": 58,
+    "title": "Improving Our I/O Project",
+    "chapter": "Functional Language Features: Iterators and Closures",
+    "isChapterIntro": false,
+    "file": "ch13-03-improving-our-io-project.md",
+    "lineCount": 269
+  },
+  {
+    "index": 59,
+    "title": "Performance in Loops vs. Iterators",
+    "chapter": "Functional Language Features: Iterators and Closures",
+    "isChapterIntro": false,
+    "file": "ch13-04-performance.md",
+    "lineCount": 57
+  },
+  {
+    "index": 60,
+    "title": "More about Cargo and Crates.io",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": true,
+    "file": "ch14-00-more-about-cargo.md",
+    "lineCount": 14
+  },
+  {
+    "index": 61,
+    "title": "Customizing Builds with Release Profiles",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": false,
+    "file": "ch14-01-release-profiles.md",
+    "lineCount": 75
+  },
+  {
+    "index": 62,
+    "title": "Publishing a Crate to Crates.io",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": false,
+    "file": "ch14-02-publishing-to-crates-io.md",
+    "lineCount": 553
+  },
+  {
+    "index": 63,
+    "title": "Cargo Workspaces",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": false,
+    "file": "ch14-03-cargo-workspaces.md",
+    "lineCount": 415
+  },
+  {
+    "index": 64,
+    "title": "Installing Binaries with `cargo install`",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": false,
+    "file": "ch14-04-installing-binaries.md",
+    "lineCount": 48
+  },
+  {
+    "index": 65,
+    "title": "Extending Cargo with Custom Commands",
+    "chapter": "More about Cargo and Crates.io",
+    "isChapterIntro": false,
+    "file": "ch14-05-extending-cargo.md",
+    "lineCount": 17
+  },
+  {
+    "index": 66,
+    "title": "Smart Pointers",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": true,
+    "file": "ch15-00-smart-pointers.md",
+    "lineCount": 46
+  },
+  {
+    "index": 67,
+    "title": "Using `Box<T>` to Point to Data on the Heap",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-01-box.md",
+    "lineCount": 305
+  },
+  {
+    "index": 68,
+    "title": "Treating Smart Pointers Like Regular References",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-02-deref.md",
+    "lineCount": 382
+  },
+  {
+    "index": 69,
+    "title": "Running Code on Cleanup with the `Drop` Trait",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-03-drop.md",
+    "lineCount": 205
+  },
+  {
+    "index": 70,
+    "title": "`Rc<T>`, the Reference Counted Smart Pointer",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-04-rc.md",
+    "lineCount": 240
+  },
+  {
+    "index": 71,
+    "title": "`RefCell<T>` and the Interior Mutability Pattern",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-05-interior-mutability.md",
+    "lineCount": 552
+  },
+  {
+    "index": 72,
+    "title": "Reference Cycles Can Leak Memory",
+    "chapter": "Smart Pointers",
+    "isChapterIntro": false,
+    "file": "ch15-06-reference-cycles.md",
+    "lineCount": 456
+  },
+  {
+    "index": 73,
+    "title": "Fearless Concurrency",
+    "chapter": "Fearless Concurrency",
+    "isChapterIntro": true,
+    "file": "ch16-00-concurrency.md",
+    "lineCount": 49
+  },
+  {
+    "index": 74,
+    "title": "Using Threads to Run Code Simultaneously",
+    "chapter": "Fearless Concurrency",
+    "isChapterIntro": false,
+    "file": "ch16-01-threads.md",
+    "lineCount": 413
+  },
+  {
+    "index": 75,
+    "title": "Transfer Data Between Threads with Message Passing",
+    "chapter": "Fearless Concurrency",
+    "isChapterIntro": false,
+    "file": "ch16-02-message-passing.md",
+    "lineCount": 382
+  },
+  {
+    "index": 76,
+    "title": "Shared-State Concurrency",
+    "chapter": "Fearless Concurrency",
+    "isChapterIntro": false,
+    "file": "ch16-03-shared-state.md",
+    "lineCount": 376
+  },
+  {
+    "index": 77,
+    "title": "Extensible Concurrency with `Send` and `Sync`",
+    "chapter": "Fearless Concurrency",
+    "isChapterIntro": false,
+    "file": "ch16-04-extensible-concurrency-sync-and-send.md",
+    "lineCount": 101
+  },
+  {
+    "index": 78,
+    "title": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": true,
+    "file": "ch17-00-async-await.md",
+    "lineCount": 167
+  },
+  {
+    "index": 79,
+    "title": "Futures and the Async Syntax",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-01-futures-and-syntax.md",
+    "lineCount": 463
+  },
+  {
+    "index": 80,
+    "title": "Applying Concurrency with Async",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-02-concurrency-with-async.md",
+    "lineCount": 545
+  },
+  {
+    "index": 81,
+    "title": "Working With Any Number of Futures",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-03-more-futures.md",
+    "lineCount": 344
+  },
+  {
+    "index": 82,
+    "title": "Streams: Futures in Sequence",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-04-streams.md",
+    "lineCount": 123
+  },
+  {
+    "index": 83,
+    "title": "A Closer Look at the Traits for Async",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-05-traits-for-async.md",
+    "lineCount": 572
+  },
+  {
+    "index": 84,
+    "title": "Futures, Tasks, and Threads",
+    "chapter": "Fundamentals of Asynchronous Programming: Async, Await, Futures, and Streams",
+    "isChapterIntro": false,
+    "file": "ch17-06-futures-tasks-threads.md",
+    "lineCount": 122
+  },
+  {
+    "index": 85,
+    "title": "Object Oriented Programming Features",
+    "chapter": "Object Oriented Programming Features",
+    "isChapterIntro": true,
+    "file": "ch18-00-oop.md",
+    "lineCount": 17
+  },
+  {
+    "index": 86,
+    "title": "Characteristics of Object-Oriented Languages",
+    "chapter": "Object Oriented Programming Features",
+    "isChapterIntro": false,
+    "file": "ch18-01-what-is-oo.md",
+    "lineCount": 177
+  },
+  {
+    "index": 87,
+    "title": "Using Trait Objects to Abstract over Shared Behavior",
+    "chapter": "Object Oriented Programming Features",
+    "isChapterIntro": false,
+    "file": "ch18-02-trait-objects.md",
+    "lineCount": 347
+  },
+  {
+    "index": 88,
+    "title": "Implementing an Object-Oriented Design Pattern",
+    "chapter": "Object Oriented Programming Features",
+    "isChapterIntro": false,
+    "file": "ch18-03-oo-design-patterns.md",
+    "lineCount": 737
+  },
+  {
+    "index": 89,
+    "title": "Patterns and Matching",
+    "chapter": "Patterns and Matching",
+    "isChapterIntro": true,
+    "file": "ch19-00-patterns.md",
+    "lineCount": 29
+  },
+  {
+    "index": 90,
+    "title": "All the Places Patterns Can Be Used",
+    "chapter": "Patterns and Matching",
+    "isChapterIntro": false,
+    "file": "ch19-01-all-the-places-for-patterns.md",
+    "lineCount": 326
+  },
+  {
+    "index": 91,
+    "title": "Refutability: Whether a Pattern Might Fail to Match",
+    "chapter": "Patterns and Matching",
+    "isChapterIntro": false,
+    "file": "ch19-02-refutability.md",
+    "lineCount": 129
+  },
+  {
+    "index": 92,
+    "title": "Pattern Syntax",
+    "chapter": "Patterns and Matching",
+    "isChapterIntro": false,
+    "file": "ch19-03-pattern-syntax.md",
+    "lineCount": 864
+  },
+  {
+    "index": 93,
+    "title": "Advanced Features",
+    "chapter": "Advanced Features",
+    "isChapterIntro": true,
+    "file": "ch20-00-advanced-features.md",
+    "lineCount": 22
+  },
+  {
+    "index": 94,
+    "title": "Unsafe Rust",
+    "chapter": "Advanced Features",
+    "isChapterIntro": false,
+    "file": "ch20-01-unsafe-rust.md",
+    "lineCount": 717
+  },
+  {
+    "index": 95,
+    "title": "Advanced Traits",
+    "chapter": "Advanced Features",
+    "isChapterIntro": false,
+    "file": "ch20-02-advanced-traits.md",
+    "lineCount": 691
+  },
+  {
+    "index": 96,
+    "title": "Advanced Types",
+    "chapter": "Advanced Features",
+    "isChapterIntro": false,
+    "file": "ch20-03-advanced-types.md",
+    "lineCount": 367
+  },
+  {
+    "index": 97,
+    "title": "Advanced Functions and Closures",
+    "chapter": "Advanced Features",
+    "isChapterIntro": false,
+    "file": "ch20-04-advanced-functions-and-closures.md",
+    "lineCount": 240
+  },
+  {
+    "index": 98,
+    "title": "Macros",
+    "chapter": "Advanced Features",
+    "isChapterIntro": false,
+    "file": "ch20-05-macros.md",
+    "lineCount": 591
+  },
+  {
+    "index": 99,
+    "title": "Final Project: Building a Multithreaded Web Server",
+    "chapter": "Final Project: Building a Multithreaded Web Server",
+    "isChapterIntro": true,
+    "file": "ch21-00-final-project-a-web-server.md",
+    "lineCount": 41
+  },
+  {
+    "index": 100,
+    "title": "Building a Single-Threaded Web Server",
+    "chapter": "Final Project: Building a Multithreaded Web Server",
+    "isChapterIntro": false,
+    "file": "ch21-01-single-threaded.md",
+    "lineCount": 609
+  },
+  {
+    "index": 101,
+    "title": "From Single-Threaded to Multithreaded Server",
+    "chapter": "Final Project: Building a Multithreaded Web Server",
+    "isChapterIntro": false,
+    "file": "ch21-02-multithreaded.md",
+    "lineCount": 1034
+  },
+  {
+    "index": 102,
+    "title": "Graceful Shutdown and Cleanup",
+    "chapter": "Final Project: Building a Multithreaded Web Server",
+    "isChapterIntro": false,
+    "file": "ch21-03-graceful-shutdown-and-cleanup.md",
+    "lineCount": 475
+  },
+  {
+    "index": 103,
+    "title": "Appendix",
+    "chapter": "Appendix",
+    "isChapterIntro": true,
+    "file": "appendix-00.md",
+    "lineCount": 4
+  },
+  {
+    "index": 104,
+    "title": "A - Keywords",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-01-keywords.md",
+    "lineCount": 140
+  },
+  {
+    "index": 105,
+    "title": "B - Operators and Symbols",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-02-operators.md",
+    "lineCount": 206
+  },
+  {
+    "index": 106,
+    "title": "C - Derivable Traits",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-03-derivable-traits.md",
+    "lineCount": 185
+  },
+  {
+    "index": 107,
+    "title": "D - Useful Development Tools",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-04-useful-development-tools.md",
+    "lineCount": 169
+  },
+  {
+    "index": 108,
+    "title": "E - Editions",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-05-editions.md",
+    "lineCount": 59
+  },
+  {
+    "index": 109,
+    "title": "F - Translations of the Book",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-06-translation.md",
+    "lineCount": 32
+  },
+  {
+    "index": 110,
+    "title": "G - How Rust is Made and \u201cNightly Rust\u201d",
+    "chapter": "Appendix",
+    "isChapterIntro": false,
+    "file": "appendix-07-nightly-rust.md",
+    "lineCount": 206
+  }
+]
